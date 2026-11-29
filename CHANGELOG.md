@@ -5,11 +5,20 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
+## [1.2.6] - 2026-11-28 UNRELEASED
+
+### Changed
+
+- updated 'ts_lib_xrtxp' version to 1.2.5
+	- TsLibXrtxp: fixed handling of 'Cumulative number of packets lost' value in RTCP Receiver Report (RR) blocks
+
 ## [1.2.5] - 2026-11-25
 
 ### Changed
 
 - updated 'ts_lib_xrtxp' version to 1.2.4
+	- TsLibXrtxp: added support for RTP media direction (read-/send-only) in SDP consumer
+
 - improved GraalVM JDK installation in Docker Images
 
 ### Fixed
